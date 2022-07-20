@@ -16,3 +16,6 @@ On both Windows and Macs, files are typically downloaded to your "Downloads" fol
 
 You may have accidentally installed it under a different version of Python than you're currently using to run your program. On macs, you will likely need to use `pip3` to install termcolor, and then the corresponding `python3` to run programs. 
 
+## When running jupyter notebook, I get an error like ".ipynb is not trusted"
+
+This can happen when the exercise files you downloaded are "untrusted" and aren't allowed to execute random Python code on your computer. If you choose to trust the exercise files (and please do!), run the command ```jupyter trust *.ipynb``` in the exercise files directory. 
