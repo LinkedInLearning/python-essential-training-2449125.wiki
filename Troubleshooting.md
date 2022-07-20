@@ -19,3 +19,12 @@ You may have accidentally installed it under a different version of Python than 
 ## When running jupyter notebook, I get an error like ".ipynb is not trusted"
 
 This can happen when the exercise files you downloaded are "untrusted" and aren't allowed to execute random Python code on your computer. If you choose to trust the exercise files (and please do!), run the command ```jupyter trust *.ipynb``` in the exercise files directory. 
+
+## When running jupyter notebook, I get an error like "command not found:py" 
+
+I have not personally seen this error, but one user had some success by upgrading pip to the latest version. If you experience this error, please let me know!
+
+# Using Conda to install Jupyter notebooks
+
+Do you have a problem that hasn't been answered here or on the web? Tired of trying this with pip? There is another method of installing packages, including Jupyter notebooks. See: https://www.linkedin.com/learning/introducing-jupyter/installing-jupyter
+
