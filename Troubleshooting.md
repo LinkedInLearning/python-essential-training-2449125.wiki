@@ -28,6 +28,29 @@ I have not personally seen this error, but one user had some success by upgradin
 
 This may be a case of Windows not being able to "find" Jupyter after it's installed. Follow Step 2 here: https://technolads.com/jupyter-is-not-recognized-as-an-internal-or-external-command/ You can find out where your Python installation is by using the command ```where python``` in the terminal. Make sure that you put the path up to the "/scripts" folder under your Python installation!
 
+## "ERROR: Could not build wheels for psutil, which is required to install pyproject.toml-based projects"
+
+This can happen when you have a new M1 Mac. Download the latest version of Mambaforge for MacOSX arm64 here: https://conda-forge.org/miniforge/ 
+
+Install conda by running ```./Mambaforge-4.12.0-2-MacOSX-arm64.sh```
+
+You may need to change the permissions on the file to be able to run it ```chmod 755 Mambaforge-4.12.0-2-MacOSX-arm64.sh```
+
+Run the file ```./Mambaforge-4.12.0-2-MacOSX-arm64.sh```
+
+Press enter to continue
+<img width="517" alt="image" src="https://user-images.githubusercontent.com/468917/180123935-f56d9ec2-6464-4b07-addb-cd91525fb520.png">
+
+Type "yes" and hit enter to continue
+
+<img width="422" alt="image" src="https://user-images.githubusercontent.com/468917/180123905-a9ee2fa1-d0fc-49f8-8785-feb29c3c1a24.png">
+
+Type "yes" and hit enter to continue
+
+<img width="418" alt="image" src="https://user-images.githubusercontent.com/468917/180124018-5d801d64-2109-45e6-ad8f-5c9fa8a29ee1.png">
+
+
+
 # Using Conda to install Jupyter notebooks
 
 Do you have a problem that hasn't been answered here or on the web? Tired of trying this with pip? There is another method of installing packages, including Jupyter notebooks. See: https://www.linkedin.com/learning/introducing-jupyter/installing-jupyter
