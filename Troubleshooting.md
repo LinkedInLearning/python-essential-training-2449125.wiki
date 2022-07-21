@@ -39,6 +39,7 @@ You may need to change the permissions on the file to be able to run it ```chmod
 Run the file ```./Mambaforge-4.12.0-2-MacOSX-arm64.sh```
 
 Press enter to continue
+
 <img width="517" alt="image" src="https://user-images.githubusercontent.com/468917/180123935-f56d9ec2-6464-4b07-addb-cd91525fb520.png">
 
 Type "yes" and hit enter to continue
@@ -49,7 +50,9 @@ Type "yes" and hit enter to continue
 
 <img width="418" alt="image" src="https://user-images.githubusercontent.com/468917/180124018-5d801d64-2109-45e6-ad8f-5c9fa8a29ee1.png">
 
+Close the terminal and re-open it. 
 
+You should have the ```conda``` command installed. Use ```conda install notebook``` to install Jupyter
 
 # Using Conda to install Jupyter notebooks
 
