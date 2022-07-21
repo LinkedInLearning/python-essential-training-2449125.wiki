@@ -24,6 +24,10 @@ This can happen when the exercise files you downloaded are "untrusted" and aren'
 
 I have not personally seen this error, but one user had some success by upgrading pip to the latest version. If you experience this error, please let me know!
 
+## You installed Jupyter successfully with pip, but get the error "'jupyter' is not recognized as an internal or external command, operable program or batch file"
+
+This may be a case of Windows not being able to "find" Jupyter after it's installed. Follow Step 2 here: https://technolads.com/jupyter-is-not-recognized-as-an-internal-or-external-command/ You can find out where your Python installation is by using the command ```where python``` in the terminal. Make sure that you put the path up to the "/scripts" folder under your Python installation!
+
 # Using Conda to install Jupyter notebooks
 
 Do you have a problem that hasn't been answered here or on the web? Tired of trying this with pip? There is another method of installing packages, including Jupyter notebooks. See: https://www.linkedin.com/learning/introducing-jupyter/installing-jupyter
