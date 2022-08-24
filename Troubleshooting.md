@@ -1,3 +1,7 @@
+## Any issue with Jupyter installation on Windows
+
+Good news: Visual Studio Code is free, works excellently with Windows, and it can run Jupyter notebook files! https://code.visualstudio.com/ 
+There are some other fixes in this document, but if you're not picky about what the files look like and where they're run, opening them in Visual Studio is a great workaround!
 
 ## Pip was not installed, or not correctly installed
 You may get an error message like: `Pip is not recognized as an internal or external command, operable program or batch file.` or `command not found: asdf`
