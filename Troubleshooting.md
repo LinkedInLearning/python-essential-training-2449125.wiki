@@ -1,8 +1,3 @@
-## Any issue with Jupyter installation on Windows
-
-Good news: Visual Studio Code is free, works excellently with Windows, and it can run Jupyter notebook files! https://code.visualstudio.com/ 
-There are some other fixes in this document, but if you're not picky about what the files look like and where they're run, opening them in Visual Studio is a great workaround!
-
 ## Pip was not installed, or not correctly installed
 You may get an error message like: `Pip is not recognized as an internal or external command, operable program or batch file.` or `command not found: asdf`
 
@@ -11,6 +6,10 @@ I recommend installing pip by downloading the file "get-pip.py" and running it w
 ## I get a message like "No such file or directory" 
 
 Make sure you are using the file path on *your* computer that you downloaded the exercise files to, and not copying exactly what was written in the course video! You have probably downloaded the exercise files to a different path than I did. 
+
+## I get a message like "xcode-select: note: no developer tools were found at '/Applications/Xcode.app', requesting install"
+
+You are missing xcode developer tools on your mac. Run `xcode-select --install` from the terminal command line
 
 ## I cannot locate the exercise files or don't know where the files are downloaded to
 
@@ -57,6 +56,11 @@ Type "yes" and hit enter to continue
 Close the terminal and re-open it. 
 
 You should have the ```conda``` command installed. Use ```conda install notebook``` to install Jupyter
+
+# Using Visual Studio instead of installing Jupyter
+
+Good news: Visual Studio Code is free, works excellently on Windows and Macs, and it can run Jupyter notebook files! https://code.visualstudio.com/ 
+There are some other fixes in this document, but if you're not picky about what the files look like and where they're run, opening them in Visual Studio is a great workaround!
 
 # Using Conda to install Jupyter notebooks
 
