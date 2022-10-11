@@ -1,7 +1,10 @@
-## Pip was not installed, or not correctly installed
-You may get an error message like: `Pip is not recognized as an internal or external command, operable program or batch file.` or `command not found: asdf`
+## I get a message like: `Pip is not recognized as an internal or external command, operable program or batch file.` or `command not found: pip`
 
 I recommend installing pip by downloading the file "get-pip.py" and running it with `python get-pip.py` See instructions here: https://pip.pypa.io/en/stable/installation/#get-pip-py
+
+## I get a message like "'jupyter' is not recognized as an internal or external command" or "command not found: jupyter"
+
+Try running jupyter with `python -m notebook` instead (on Macs, you may need to use "python3")
 
 ## I get a message like "No such file or directory" 
 
@@ -17,7 +20,7 @@ On both Windows and Macs, files are typically downloaded to your "Downloads" fol
 
 ## I installed termcolor, but get an error "No module named termcolor"
 
-You may have accidentally installed it under a different version of Python than you're currently using to run your program. On macs, you will likely need to use `pip3` to install termcolor, and then the corresponding `python3` to run programs. 
+You may have accidentally installed it under a different version of Python than you're currently using to run your program. On macs, you will likely need to use `pip3` to install termcolor, and then the corresponding `python3` to run programs.
 
 ## When running jupyter notebook, I get an error like ".ipynb is not trusted"
 
