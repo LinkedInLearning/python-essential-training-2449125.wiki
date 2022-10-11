@@ -6,7 +6,7 @@ I recommend installing pip by downloading the file "get-pip.py" and running it w
 
 Try running jupyter with `python -m notebook` instead (on Macs, you may need to use "python3")
 
-## I get a message like "No such file or directory" 
+## When typing the command: "cd Documents/GitHub/python-essential-training..." I get a message like "No such file or directory" 
 
 Make sure you are using the file path on *your* computer that you downloaded the exercise files to, and not copying exactly what was written in the course video! You have probably downloaded the exercise files to a different path than I did. 
 
